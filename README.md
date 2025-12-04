@@ -10,3 +10,6 @@ Due to the dataset being highly imbalanced (only 16% attrition), the model predi
   - BasicSalary → slightly lower attrition with higher salary
   - YearsAtCompany → employees stay longer tend to leave less
   - JobLevel → higher job level strongly reduces attrition
+![Dashboard Overview](./outputs/figures/headcount_by_department.png)
+![Attrition Rate](./outputs/figures/attrition_rate_by_dept.png)
+
